@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Coverage report
+coverage/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
